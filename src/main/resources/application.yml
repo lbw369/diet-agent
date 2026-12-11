@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: harness-agent
+  datasource:
+    url: jdbc:mysql://localhost:3306/diet_db?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true&createDatabaseIfNotExist=true
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.diet.model
+  configuration:
+    map-underscore-to-camel-case: true
+server:
+  port: 8080
+diet:
+  llm:
+    api-key: sk-7be59231c40e49218dfb08fc792e2d22
+    base-url: https://api.deepseek.com
+    main-model: deepseek-chat
+    light-model: deepseek-chat
+  session:
+    max-history-turns: 10
+logging:
+  level:
+    com.diet: INFO

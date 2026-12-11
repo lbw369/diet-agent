@@ -1,0 +1,2377 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:oel="http://schemas.microsoft.com/office/2019/extlst" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14">
+  <w:body>
+    <w:p w14:paraId="5E1D9074" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="a3" />
+        <w:ind w:firstLine="624" />
+        <w:jc w:val="center" />
+        <w:rPr>
+          <w:rFonts w:eastAsia="黑体" />
+          <w:bCs w:val="0" />
+          <w:sz w:val="30" />
+          <w:szCs w:val="30" />
+        </w:rPr>
+      </w:pPr>
+      <w:proofErr w:type="gramStart" />
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="黑体" w:hint="eastAsia" />
+          <w:bCs w:val="0" />
+          <w:sz w:val="30" />
+          <w:szCs w:val="30" />
+        </w:rPr>
+        <w:t>广东海洋大学</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="黑体" w:hint="eastAsia" />
+          <w:sz w:val="30" />
+          <w:u w:val="single" />
+        </w:rPr>
+        <w:t xml:space="preserve">  2027</w:t>
+      </w:r>
+      <w:proofErr w:type="gramEnd" />
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="黑体" w:hint="eastAsia" />
+          <w:sz w:val="30" />
+          <w:u w:val="single" />
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="黑体" w:hint="eastAsia" />
+          <w:sz w:val="30" />
+        </w:rPr>
+        <w:t>届</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="黑体" w:hint="eastAsia" />
+          <w:bCs w:val="0" />
+          <w:sz w:val="30" />
+          <w:szCs w:val="30" />
+        </w:rPr>
+        <w:t>本科</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="黑体" w:hint="eastAsia" />
+          <w:sz w:val="30" />
+        </w:rPr>
+        <w:t>生</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="黑体" w:hint="eastAsia" />
+          <w:bCs w:val="0" />
+          <w:sz w:val="30" />
+          <w:szCs w:val="30" />
+        </w:rPr>
+        <w:t>毕业论文（设计）开题报告</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2F3B8935" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="a3" />
+        <w:ind w:firstLineChars="0" w:firstLine="0" />
+        <w:jc w:val="left" />
+        <w:rPr>
+          <w:rFonts w:eastAsia="黑体" />
+          <w:bCs w:val="0" />
+          <w:sz w:val="28" />
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="宋体" w:hint="eastAsia" />
+          <w:sz w:val="28" />
+          <w:szCs w:val="28" />
+        </w:rPr>
+        <w:t>学院：</w:t>
+      </w:r>
+      <w:proofErr w:type="gramStart" />
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="宋体" w:hint="eastAsia" />
+          <w:u w:val="single" />
+        </w:rPr>
+        <w:t>数学与计算机学院</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="宋体" w:hint="eastAsia" />
+          <w:sz w:val="28" />
+          <w:szCs w:val="28" />
+          <w:u w:val="single" />
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="宋体" w:hint="eastAsia" />
+          <w:sz w:val="28" />
+          <w:szCs w:val="28" />
+        </w:rPr>
+        <w:t xml:space="preserve"> 系</w:t>
+      </w:r>
+      <w:proofErr w:type="gramEnd" />
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="宋体" w:hint="eastAsia" />
+          <w:sz w:val="28" />
+          <w:szCs w:val="28" />
+        </w:rPr>
+        <w:t>：</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="宋体" w:hint="eastAsia" />
+          <w:sz w:val="28" />
+          <w:szCs w:val="28" />
+          <w:u w:val="single" />
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      <w:proofErr w:type="gramStart" />
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="宋体" w:hint="eastAsia" />
+          <w:u w:val="single" />
+        </w:rPr>
+        <w:t xml:space="preserve">信息与计算科学系 </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="宋体" w:hint="eastAsia" />
+          <w:sz w:val="28" />
+          <w:szCs w:val="28" />
+          <w:u w:val="single" />
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="宋体" w:hint="eastAsia" />
+          <w:sz w:val="28" />
+          <w:szCs w:val="28" />
+        </w:rPr>
+        <w:t>专业</w:t>
+      </w:r>
+      <w:proofErr w:type="gramEnd" />
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="宋体" w:hint="eastAsia" />
+          <w:sz w:val="28" />
+          <w:szCs w:val="28" />
+        </w:rPr>
+        <w:t>：</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="宋体" w:hint="eastAsia" />
+          <w:u w:val="single" />
+        </w:rPr>
+        <w:t>信息与计算科学</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="0" w:type="auto" />
+        <w:jc w:val="center" />
+        <w:tblBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto" />
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto" />
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto" />
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto" />
+          <w:insideH w:val="single" w:sz="4" w:space="0" w:color="auto" />
+          <w:insideV w:val="single" w:sz="4" w:space="0" w:color="auto" />
+        </w:tblBorders>
+        <w:tblLayout w:type="fixed" />
+        <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1" />
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="1330" />
+        <w:gridCol w:w="257" />
+        <w:gridCol w:w="1707" />
+        <w:gridCol w:w="162" />
+        <w:gridCol w:w="851" />
+        <w:gridCol w:w="850" />
+        <w:gridCol w:w="745" />
+        <w:gridCol w:w="1352" />
+        <w:gridCol w:w="540" />
+        <w:gridCol w:w="1726" />
+      </w:tblGrid>
+      <w:tr w:rsidR="0022649E" w14:paraId="4DCDF39F" w14:textId="77777777">
+        <w:trPr>
+          <w:trHeight w:val="446" />
+          <w:tblHeader />
+          <w:jc w:val="center" />
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1330" w:type="dxa" />
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="1A0B92A5" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-50" w:left="-105" w:rightChars="-50" w:right="-105" />
+              <w:jc w:val="center" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>学号</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2126" w:type="dxa" />
+            <w:gridSpan w:val="3" />
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="490575FE" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-50" w:left="-105" w:rightChars="-50" w:right="-105" />
+              <w:jc w:val="center" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>202311921325</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="851" w:type="dxa" />
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="718C77FF" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-50" w:left="-105" w:rightChars="-50" w:right="-105" />
+              <w:jc w:val="center" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>姓名</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1595" w:type="dxa" />
+            <w:gridSpan w:val="2" />
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="34E472F7" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-50" w:left="-105" w:rightChars="-50" w:right="-105" />
+              <w:jc w:val="center" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>薛竣桦</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1352" w:type="dxa" />
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="3B1B34FD" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-50" w:left="-105" w:rightChars="-50" w:right="-105" />
+              <w:jc w:val="center" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>班名</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2266" w:type="dxa" />
+            <w:gridSpan w:val="2" />
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="1DCC9DC9" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-50" w:left="-105" w:rightChars="-50" w:right="-105" />
+              <w:jc w:val="center" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>信计</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>1233</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="0022649E" w14:paraId="66665F11" w14:textId="77777777">
+        <w:trPr>
+          <w:trHeight w:val="365" />
+          <w:tblHeader />
+          <w:jc w:val="center" />
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1587" w:type="dxa" />
+            <w:gridSpan w:val="2" />
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="7107FF2A" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-50" w:left="-105" w:rightChars="-50" w:right="-105" />
+              <w:jc w:val="center" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>毕业论文</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="5AD4D762" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-50" w:left="-105" w:rightChars="-50" w:right="-105" />
+              <w:jc w:val="center" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>（设计）题目</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="7933" w:type="dxa" />
+            <w:gridSpan w:val="8" />
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="32579E73" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-50" w:left="-105" w:rightChars="-50" w:right="-105" />
+              <w:jc w:val="center" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>基于大语言模型的多轮饮食推荐系统设计与实现</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="0022649E" w14:paraId="3B246505" w14:textId="77777777">
+        <w:trPr>
+          <w:trHeight w:val="446" />
+          <w:tblHeader />
+          <w:jc w:val="center" />
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1330" w:type="dxa" />
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="0059FF59" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-50" w:left="-105" w:rightChars="-50" w:right="-105" />
+              <w:jc w:val="center" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>指导教师</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1964" w:type="dxa" />
+            <w:gridSpan w:val="2" />
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="17A5A997" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-50" w:left="-105" w:rightChars="-50" w:right="-105" />
+              <w:jc w:val="center" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>杜红</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1863" w:type="dxa" />
+            <w:gridSpan w:val="3" />
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="4967B86F" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-50" w:left="-105" w:rightChars="-50" w:right="-105" />
+              <w:jc w:val="center" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>所在单位、部门</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2097" w:type="dxa" />
+            <w:gridSpan w:val="2" />
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="2B1B5379" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-50" w:left="-105" w:rightChars="-50" w:right="-105" />
+              <w:jc w:val="center" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>信息与计算科学系</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="540" w:type="dxa" />
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="525E0A25" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-50" w:left="-105" w:rightChars="-50" w:right="-105" />
+              <w:jc w:val="center" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>职称</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1726" w:type="dxa" />
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="7CB80853" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-50" w:left="-105" w:rightChars="-50" w:right="-105" />
+              <w:jc w:val="center" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>教授</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="0022649E" w14:paraId="3E76CF8C" w14:textId="77777777">
+        <w:trPr>
+          <w:trHeight w:val="10892" />
+          <w:jc w:val="center" />
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="9520" w:type="dxa" />
+            <w:gridSpan w:val="10" />
+          </w:tcPr>
+          <w:p w14:paraId="7E4436DF" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLineChars="200" w:firstLine="422" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:b />
+                <w:bCs />
+                <w:color w:val="0070C0" />
+                <w:sz w:val="18" />
+                <w:szCs w:val="18" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b />
+              </w:rPr>
+              <w:t xml:space="preserve">1. </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b />
+              </w:rPr>
+              <w:t>设计的目的和意义</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="49363E25" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t xml:space="preserve">日常就餐看似简单，实际上需要同时考虑餐次、口味、场景、便利程度和健康目标。对在校学生和上班族来说，困难往往不在于缺少营养常识，而在于时间紧张，来不及把“这顿想清淡些，但要热、要快”这类模糊想法落实成具体的一餐。《“健康中国2030”规划纲要》把合理膳食列为健康促进的基础内容</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t xml:space="preserve">[1]</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">，《中国居民膳食指南（2022）》又把食物多样、能量平衡和清淡少盐写成可以对照的建议</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t xml:space="preserve">[2]</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">。要让这些原则真正走进日常三餐，就需要一个能听懂自然语言、记得住当餐情境、并且只在真实可选餐食中做选择的工具，这正是本设计想要解决的问题。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="79B4885D" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t xml:space="preserve">从现有工具看，常见的菜谱应用和依据历史点击的推荐，主要刻画用户的长期偏好，难以处理当餐才提出的具体条件，也缺少追问和修正的机制</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t xml:space="preserve">[3][4]</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">。饮食推荐研究虽然已经注意到菜系、口感和工艺等信息</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t xml:space="preserve">[5]</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">，但不少系统仍停留在一次性给出列表的阶段，对话过程、推荐依据和安全边界没有串成一条可以复查的链路。而如果直接让大语言模型凭空生成菜名，又容易写出库中并不存在的餐食，甚至把日常饮食建议说成诊断、治疗或减肥承诺。如何既利用大语言模型的理解与表达能力，又避免上述问题，正是本设计的出发点。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="4891F10F" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t xml:space="preserve">本设计的实际意义主要有三点。一是降低就餐决策成本：本设计拟把餐次、心情、场景、健康目标、菜系、口味和便捷性整理成结构化槽位，信息不足时先向用户追问，条件充分后再从公共餐食库或个人餐食库中检索排序，并给出推荐理由。二是让推荐落在用户吃得到的范围内：系统将个人餐食与公共餐食分开存放，推荐结果只来自这两类真实存在的餐食。三是守住健康建议的边界：系统会拦截诊断、治疗、极端节食和绝对化承诺类表述，并向用户说明系统不能替代医生或营养师。为此，本设计拟由不同智能体分别负责意图识别、澄清追问、单餐说明和多餐规划，由编排服务统一控制会话状态，同时记录每次请求的意图、槽位、耗时、安全命中和用户反馈，使推荐过程有据可查。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="40837A84" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b />
+              </w:rPr>
+              <w:t xml:space="preserve">2. </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b />
+              </w:rPr>
+              <w:t>国内外设计发展状况、发展水平与存在问题</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="00E88395" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t>对话式推荐使用户可以在多轮对话中说明偏好，系统也可以追问并解释原因。</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">Gao </w:t>
+            </w:r>
+            <w:r>
+              <w:t>等把主要困难概括为偏好询问、多轮策略、对话理解与生成、探索与利用以及评价方法，并指出现有技术仍不成熟</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t>[3]</w:t>
+            </w:r>
+            <w:r>
+              <w:t>。</w:t>
+            </w:r>
+            <w:proofErr w:type="spellStart" />
+            <w:r>
+              <w:t>Jannach</w:t>
+            </w:r>
+            <w:proofErr w:type="spellEnd" />
+            <w:r>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:t>等同样强调，对话式推荐要同时处理偏好获取、推荐策略和自然语言交互，不能把一个排序模型当成完整系统</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t>[4]</w:t>
+            </w:r>
+            <w:r>
+              <w:t>。因此，饮食场景如果只有打分接口，就很难覆盖追问、换一批和一天多餐。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="45194442" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t xml:space="preserve">从近期研究看，饮食推荐正逐步转向可解释的对话交互或知识约束的生成方式。ChatDiet用编排器结合个人营养信息与人群营养信息开展推荐对话，其作者也指出，仅依靠大语言模型本身不足以实现真正的个性化</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t xml:space="preserve">[6]</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">。面向中文饮食的ElCombo使用用户画像和食物知识图谱生成套餐，说明结构化知识能够约束推荐结果</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t xml:space="preserve">[7]</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">。涂帅等利用食谱的图像、文本等信息和少量反馈缓解冷启动问题</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t xml:space="preserve">[5]</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">。Liang和Luo比较了单模型与多模型分工的差别，发现把对话管理和推荐生成拆开后，信息收集更灵活，菜品也更多样</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t xml:space="preserve">[8]</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">。这些工作为本设计提供了参照，但有的依赖较重的营养模型，有的主要报告主观感受，直接照搬到本科毕业设计中并不现实。因此，本设计需要一条实现难度适中、过程便于复查的路线。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="4D66C41E" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t xml:space="preserve">在支撑技术方面，ReAct让模型在给出答案前交替进行推理和外部行动</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t xml:space="preserve">[9]</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">；检索增强生成先取出证据再生成文字，以减轻事实错误</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t xml:space="preserve">[10]</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">。AutoGen把复杂任务拆成可协作的多个智能体</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t xml:space="preserve">[11]</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">，AgentScope进一步提供消息交换、工具调用和容错等开发支持</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t xml:space="preserve">[12]</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">。思维链有助于模型分步判断</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t xml:space="preserve">[13]</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">；用另一个模型按预定维度打分可以辅助评价，但应与规则和人工标注相互对照，不宜单独作为结论</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:vertAlign w:val="superscript" />
+              </w:rPr>
+              <w:t xml:space="preserve">[14]</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">。对照日常就餐场景，现有设计仍存在四个问题：生成结果未必存在于可选餐食库中，多轮对话的槽位容易丢失或被重复追问，健康建议容易滑向医疗结论，缺少意图、槽位、耗时和安全的成套记录。本设计将围绕这四个问题展开，范围限定在日常饮食推荐，不扩展到临床处方和全网菜谱。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="0229C7B1" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t xml:space="preserve">从发展水平看，国外研究在对话策略、检索约束和多智能体框架上相对成熟，国内研究则更贴近中文食谱、口味和菜系。但把槽位状态、餐食数据库、风险拦截和请求追踪放进同一个可演示系统的本科规模方案，在国内外都还不多见。本设计并不追求超过上述论文的营养模型或知识图谱，而是拟将已经公开的思路收束到一个边界清楚的饮食任务中：由模型负责理解和说明，由数据库负责候选，由规则负责追问、安全和状态管理。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="5AC018DB" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLineChars="200" w:firstLine="422" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b />
+              </w:rPr>
+              <w:t xml:space="preserve">3. </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b />
+              </w:rPr>
+              <w:t>设计主要内容、预期目标及拟解决的关键问题</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="67E0DBB6" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t>本设计计划完成一个面向日常就餐的推荐系统，页面拟包括对话推荐、个人餐食维护、公共餐食维护、请求追踪和评估。后端用</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve"> Spring Boot </w:t>
+            </w:r>
+            <w:r>
+              <w:t>组织业务，用</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve"> MySQL </w:t>
+            </w:r>
+            <w:r>
+              <w:t>保存会话、消息、餐食、槽位选项、反馈和追踪，用</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:proofErr w:type="spellStart" />
+            <w:r>
+              <w:t>MyBatis</w:t>
+            </w:r>
+            <w:proofErr w:type="spellEnd" />
+            <w:r>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:t>访问数据。语言理解与回复计划通过</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:proofErr w:type="spellStart" />
+            <w:r>
+              <w:t>AgentScope</w:t>
+            </w:r>
+            <w:proofErr w:type="spellEnd" />
+            <w:r>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:t>调用通义千问，意图识别、澄清、单餐回复和多餐回复使用不同提示词，避免一个提示词同时承担理解、检索和说明。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="5CAD1146" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t>一轮对话由编排服务串行处理。系统先识别意图，分为请求推荐、需要澄清、调整上一轮结果、多餐规划、健康风险和与饮食无关的闲聊，再结合历史状态修正并合并槽位。餐次缺失时必须追问；若还没有明确的菜系、口味、场景或便捷要求，健康目标缺失时也要追问。是否追问由规则决定，问句由澄清智能体生成，失败时使用固定问句。条件足够后，按公共库或个人库检索，并用七个槽位的重合程度排序，由回复智能体依据候选撰写理由。多餐请求按餐次拆开。回复生成后做风险检查，出现诊断治疗、极端节食或绝对化减肥表述时，改为保守提示。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="72AC6FC8" w14:textId="0690947A" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:t xml:space="preserve">本设计的预期目标对应第2节提出的四个问题，具体有四项：第一，用户能用自然语言完成推荐、条件补全、结果调整和多餐安排，多轮对话中槽位不丢失、不重复追问；第二，推荐结果全部来自餐食库，个人库为空时给出明确提示，不临时编造菜名；第三，系统不提供诊断和治疗建议，对极端节食和绝对化表述给出保守提示；第四，每次请求都留下完整追踪，可事后标注期望意图、槽位和澄清动作，并查看耗时、备用回复、禁止表述、候选是否被改写以及用户是否接受。在上述系统实现的基础上，完成毕业论文的撰写。拟解决的关键问题与预期目标一一对应：如何在模型输出不稳定时修正意图、合并槽位；如何判断信息是否充分、何时必须追问；如何把模型生成的回复限制在已检索的候选之内；如何通过规则、人工标注和用户反馈相结合的方式，同时检查任务是否做对、回答是否安全。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="26318003" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t>用户可见的结果计划包括三类。对话页返回追问或若干餐食卡片，卡片只展示餐食名称和推荐理由。餐食页分别维护个人库和公共库，并维护槽位可选值。追踪页按一次请求查看中间步骤，评估页按时间范围汇总标注结果和用户反馈。反馈只记录接受、拒绝和简短原因，不采集病史、体重等敏感健康档案。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="2B7670E7" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLineChars="200" w:firstLine="422" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b />
+              </w:rPr>
+              <w:t xml:space="preserve">4. </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b />
+              </w:rPr>
+              <w:t>设计方案与技术路线</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="630BECB1" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="005266BE">
+            <w:pPr>
+              <w:spacing w:before="120" w:line="300" w:lineRule="auto" />
+              <w:jc w:val="center" />
+            </w:pPr>
+            <w:r>
+              <w:pict w14:anchorId="03030929">
+                <v:shapetype id="_x0000_t75" coordsize="21600,21600" o:spt="75" o:preferrelative="t" path="m@4@5l@4@11@9@11@9@5xe" filled="f" stroked="f">
+                  <v:stroke joinstyle="miter" />
+                  <v:formulas>
+                    <v:f eqn="if lineDrawn pixelLineWidth 0" />
+                    <v:f eqn="sum @0 1 0" />
+                    <v:f eqn="sum 0 0 @1" />
+                    <v:f eqn="prod @2 1 2" />
+                    <v:f eqn="prod @3 21600 pixelWidth" />
+                    <v:f eqn="prod @3 21600 pixelHeight" />
+                    <v:f eqn="sum @0 0 1" />
+                    <v:f eqn="prod @6 1 2" />
+                    <v:f eqn="prod @7 21600 pixelWidth" />
+                    <v:f eqn="sum @8 21600 0" />
+                    <v:f eqn="prod @7 21600 pixelHeight" />
+                    <v:f eqn="sum @10 21600 0" />
+                  </v:formulas>
+                  <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect" />
+                  <o:lock v:ext="edit" aspectratio="t" />
+                </v:shapetype>
+                <v:shape id="_x0000_i1025" type="#_x0000_t75" alt="" style="width:229.3pt;height:218.1pt">
+                  <v:imagedata r:id="rId6" o:title="" croptop="1096f" cropright="814f" />
+                </v:shape>
+              </w:pict>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="0D15B685" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:after="80" w:line="300" w:lineRule="auto" />
+              <w:jc w:val="center" />
+            </w:pPr>
+            <w:r>
+              <w:t>图</w:t>
+            </w:r>
+            <w:r>
+              <w:t xml:space="preserve">1 </w:t>
+            </w:r>
+            <w:r>
+              <w:t>技术路线</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="5EC93B06" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t xml:space="preserve">技术路线如图1所示。本设计把研究方向限定为受约束的饮食对话推荐，不扩展到食物图像识别或通用聊天机器人。第一条路线是槽位建模。本设计拟把一餐需求固定为餐次、心情、场景、健康目标、菜系、口味和便捷性七个槽位，槽位取值来自可维护的选项表，而不是由模型随意发明标签；一次会话划分为开始、澄清、推荐和规划四个阶段，用户的后一句话按所处阶段来理解，例如“清淡一点”“再换几个”优先看作对上一轮结果的调整。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="75C99EF5" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t xml:space="preserve">第二条路线是规则与模型分工。意图智能体负责提取意图和槽位，规则负责判断信息是否够用、合并历史条件，并在模型无有效输出时提供备用问句；澄清智能体和回复智能体只生成语言，不直接改写数据库中的会话状态，能否检索、能否写入会话由编排服务统一规定。第三条路线是先检索、再排序、后说明。候选餐食先按数据来源和槽位交集从数据库召回，再按七个维度的重合比例取少量结果交给模型说明理由；模型只依据已经召回的餐食记录撰写说明，不追加候选之外的餐食。多餐规划按餐次逐一拆开处理，避免用一段文字编造全天菜单。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="7699635A" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t xml:space="preserve">第四条路线是安全控制与过程评价。风险守卫同时检查用户输入和最终回复，命中医疗化或极端节食表述时，将其替换为不替代医生的说明。评价时回放每一次追踪：有人工标注时比较意图、槽位和澄清动作；无论是否标注，都记录耗时、是否使用备用回复、回复是否越出候选以及是否出现禁止表述；需要查看解释是否贴题时，再调用评审模型，并与规则结果、用户反馈分开汇总。实现上计划采用Java 21、Spring Boot、MyBatis、MySQL和AgentScope，前端使用静态页面，使系统能在普通个人计算机上复现和演示。实施顺序上，先确定槽位、会话阶段和数据表，再实现不依赖模型的检索、排序和风险规则，然后接入四个智能体，最后补追踪标注和评估页面。每一步都保留输入和输出，便于论文用同一条请求说明“用户原话、识别结果、候选餐食、最终回复”之间的对应关系。若模型接口暂时不可用，备用文案能保证页面仍返回追问或保守说明，演示不会因为一次调用失败而中断。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="6D96FB61" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLineChars="200" w:firstLine="422" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b />
+              </w:rPr>
+              <w:t xml:space="preserve">5. </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b />
+              </w:rPr>
+              <w:t>设计方法</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="1BB3C268" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t>方法按</w:t>
+            </w:r>
+            <w:r>
+              <w:t>“</w:t>
+            </w:r>
+            <w:r>
+              <w:t>先界定问题，再实现闭环，再用记录评价</w:t>
+            </w:r>
+            <w:r>
+              <w:t>”</w:t>
+            </w:r>
+            <w:r>
+              <w:t>推进。本设计采用规则状态机加专用智能体：意图、澄清和回复分开处理，检索与状态更新由程序控制，不把理解、检索和说明放进同一次生成。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="0EF0579E" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t>具体按四步推进。第一步整理就餐场景，写清每种输入期望得到的意图、槽位和是否追问。第二步先完成会话、餐食和槽位数据，使检索与排序可以单独运行。第三步再接入意图、澄清、单餐回复和多餐回复，状态仍由编排服务写入。第四步补上风险替换、追踪标注和评估页面，并用成功、失败两组记录检查推荐是否来自候选、回复是否越界。开发与检查都在个人计算机上完成，数据表、提示词和页面分开存放；模型没有返回有效结果时使用固定问句或保守说明。餐食样例先覆盖清淡、家常、轻食和重口味几类，用来核对槽位排序是否符合当餐条件，不把餐食数量写成设计结论。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="76814D40" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t xml:space="preserve">需求用场景法整理。场景包括信息已经充足的单餐推荐、只说“想吃点东西”时的追问、换一批或改口味、一天多餐、个人库为空、使用公共库、与饮食无关的闲聊，以及涉及疾病治疗或极端节食的输入。每个场景都写明期望意图、期望槽位、是否应该追问和回复中不允许出现的内容，之后既作为开发阶段的测试用例，也作为追踪标注的参照。实现采用增量方式推进：先完成会话、消息、餐食和槽位选项，再完成检索、重排和编排，然后接入各智能体，最后补充风险守卫、反馈、标注和评估页面。提示词与业务代码分开存放，模型没有有效输出时启用备用文案。餐食数据先采用小规模样例，用于核对槽位匹配和约束是否生效。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="1BF49173" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLine="420" />
+            </w:pPr>
+            <w:r>
+              <w:t xml:space="preserve">评价分为规则、人工和用户反馈三层，必要时增加评审模型。规则层检查最终餐食是否仍属于候选、是否出现禁用表述以及响应时间。人工层在追踪上标注期望意图、槽位和澄清动作，再与系统实际结果比较。用户反馈记录对某一餐食的接受或拒绝。评审模型只在需要考察解释是否贴题、语句是否自然时开启，其打分仅作为辅助参考。分析时优先查看失败记录，区分意图判错、槽位丢失、检索为空和回复越界等原因，再决定修改规则还是修改提示词。论文与实现交叉进行，先固定系统结构和数据表，再根据测试记录整理结果、不足和改进方向。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="42BDBC45" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="300" w:lineRule="auto" />
+              <w:ind w:firstLineChars="200" w:firstLine="422" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b />
+              </w:rPr>
+              <w:t xml:space="preserve">6. </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b />
+              </w:rPr>
+              <w:t>参考文献</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="439B6E25" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:after="80" w:line="300" w:lineRule="auto" />
+              <w:ind w:left="420" w:hanging="420" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve">[1] 中共中央, 国务院. “健康中国2030”规划纲要 [EB/OL]. [2026-11-27]. https://www.gov.cn/zhengce/2016-10/25/content_5124174.htm.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="313C1E5E" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:after="80" w:line="300" w:lineRule="auto" />
+              <w:ind w:left="420" w:hanging="420" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve">[2] 中国营养学会. 中国居民膳食指南（2022） [M]. 北京: 人民卫生出版社, 2022.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="04EECD5F" w14:textId="14A45DDF" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:after="80" w:line="300" w:lineRule="auto" />
+              <w:ind w:left="420" w:hanging="420" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve">[3] GAO C, LEI W, HE X, et al. Advances and challenges in conversational recommender systems: A survey [J]. AI Open, 2021, 2:100-126.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="37F5B661" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:after="80" w:line="300" w:lineRule="auto" />
+              <w:ind w:left="420" w:hanging="420" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve">[4] JANNACH D, MANZOOR A, CAI W, et al. A survey on conversational recommender systems [J]. ACM Computing Surveys, 2021, 54 (5):1-36.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="5C9B8131" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:after="80" w:line="300" w:lineRule="auto" />
+              <w:ind w:left="420" w:hanging="420" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve">[5] 涂帅, 黄锦鸿, 朱珍民. 基于多模态的冷启动饮食推荐算法研究与实现 [J]. 计算机应用与软件, 2024, 41 (4):80-85.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="342C4C90" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:after="80" w:line="300" w:lineRule="auto" />
+              <w:ind w:left="420" w:hanging="420" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve">[6] YANG Z, KHATIBI E, NAGESH N, et al. ChatDiet: Empowering personalized nutrition-oriented food recommender chatbots through an LLM-augmented framework [J]. Smart Health, 2024, 32:100465.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="16384B0E" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:after="80" w:line="300" w:lineRule="auto" />
+              <w:ind w:left="420" w:hanging="420" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve">[7] XU Z, GU Y, XU X, et al. Developing a personalized meal recommendation system for Chinese older adults: Observational cohort study [J]. JMIR Formative Research, 2024, 8:e52170.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="61408B84" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:after="80" w:line="300" w:lineRule="auto" />
+              <w:ind w:left="420" w:hanging="420" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve">[8] LIANG M, LUO Y. Exploring multi-LLM collaboration to power conversational recommender system: A case study of dietary recommendation [C]. Proceedings of the 7th ACM Conference on Conversational User Interfaces. New York: ACM, 2025.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="72490288" w14:textId="7B5CF974" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:after="80" w:line="300" w:lineRule="auto" />
+              <w:ind w:left="420" w:hanging="420" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve">[9] YAO S, ZHAO J, YU D, et al. ReAct: Synergizing reasoning and acting in language models [C]. The Eleventh International Conference on Learning Representations. 2023.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="3150925F" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:after="80" w:line="300" w:lineRule="auto" />
+              <w:ind w:left="420" w:hanging="420" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve">[10] LEWIS P, PEREZ E, PIKTUS A, et al. Retrieval-augmented generation for knowledge-intensive NLP tasks [C]. Advances in Neural Information Processing Systems, 2020, 33:9459-9474.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="2812AF77" w14:textId="2CE97C58" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:after="80" w:line="300" w:lineRule="auto" />
+              <w:ind w:left="420" w:hanging="420" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve">[11] WU Q, BANSAL G, ZHANG J, et al. AutoGen: Enabling next-gen LLM applications via multi-agent conversation [EB/OL]. [2026-11-27]. https://arxiv.org/abs/2308.08155.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="1DF291FC" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:after="80" w:line="300" w:lineRule="auto" />
+              <w:ind w:left="420" w:hanging="420" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve">[12] GAO D, LI Z, PAN X, et al. AgentScope: A flexible yet robust multi-agent platform [EB/OL]. [2026-11-27]. https://arxiv.org/abs/2402.14034.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="44585C96" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:after="80" w:line="300" w:lineRule="auto" />
+              <w:ind w:left="420" w:hanging="420" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve">[13] WEI J, WANG X, SCHUURMANS D, et al. Chain-of-thought prompting elicits reasoning in large language models [C]. Advances in Neural Information Processing Systems, 2022, 35:24824-24837.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="0AA86405" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:after="80" w:line="300" w:lineRule="auto" />
+              <w:ind w:left="420" w:hanging="420" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:cs="宋体" w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve">[14] ZHENG L, CHIANG W L, SHENG Y, et al. Judging LLM-as-a-judge with MT-Bench and Chatbot Arena [EB/OL]. [2026-11-27]. https://arxiv.org/abs/2306.05685.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="7298C203" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+            <w:pPr>
+              <w:spacing w:after="40" w:line="300" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="333D06E6" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+            <w:pPr>
+              <w:spacing w:after="40" w:line="300" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="761292F2" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+            <w:pPr>
+              <w:spacing w:after="40" w:line="300" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="5A06841B" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+            <w:pPr>
+              <w:spacing w:after="40" w:line="300" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="28E93A59" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+            <w:pPr>
+              <w:spacing w:after="40" w:line="300" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w14:paraId="6F04F437" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+      <w:pPr>
+        <w:spacing w:line="40" w:lineRule="exact" />
+      </w:pPr>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="0" w:type="auto" />
+        <w:jc w:val="center" />
+        <w:tblBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto" />
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto" />
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto" />
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto" />
+          <w:insideH w:val="single" w:sz="4" w:space="0" w:color="auto" />
+          <w:insideV w:val="single" w:sz="4" w:space="0" w:color="auto" />
+        </w:tblBorders>
+        <w:tblLayout w:type="fixed" />
+        <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1" />
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="1754" />
+        <w:gridCol w:w="2991" />
+        <w:gridCol w:w="4746" />
+      </w:tblGrid>
+      <w:tr w:rsidR="0022649E" w14:paraId="758033FE" w14:textId="77777777">
+        <w:trPr>
+          <w:cantSplit />
+          <w:trHeight w:val="572" />
+          <w:jc w:val="center" />
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="9491" w:type="dxa" />
+            <w:gridSpan w:val="3" />
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="6" w:space="0" w:color="auto" />
+              <w:left w:val="single" w:sz="8" w:space="0" w:color="auto" />
+              <w:bottom w:val="single" w:sz="6" w:space="0" w:color="auto" />
+              <w:right w:val="single" w:sz="8" w:space="0" w:color="auto" />
+            </w:tcBorders>
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="2C19D153" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:pStyle w:val="a3" />
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-20" w:left="-42" w:rightChars="-20" w:right="-42" w:firstLineChars="0" w:firstLine="0" />
+              <w:jc w:val="center" />
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:eastAsia="黑体" w:hint="eastAsia" />
+                <w:bCs w:val="0" />
+                <w:sz w:val="30" />
+                <w:szCs w:val="30" />
+              </w:rPr>
+              <w:t>工作计划进程表</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="0022649E" w14:paraId="0417F632" w14:textId="77777777">
+        <w:trPr>
+          <w:cantSplit />
+          <w:trHeight w:val="572" />
+          <w:jc w:val="center" />
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1754" w:type="dxa" />
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="6" w:space="0" w:color="auto" />
+              <w:left w:val="single" w:sz="8" w:space="0" w:color="auto" />
+              <w:bottom w:val="single" w:sz="6" w:space="0" w:color="auto" />
+              <w:right w:val="single" w:sz="6" w:space="0" w:color="auto" />
+            </w:tcBorders>
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="5257851E" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:pStyle w:val="a3" />
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-20" w:left="-42" w:rightChars="-20" w:right="-42" w:firstLineChars="0" w:firstLine="0" />
+              <w:jc w:val="center" />
+            </w:pPr>
+            <w:proofErr w:type="gramStart" />
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+              </w:rPr>
+              <w:t>时</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve">  </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+              </w:rPr>
+              <w:t>间</w:t>
+            </w:r>
+            <w:proofErr w:type="gramEnd" />
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="7737" w:type="dxa" />
+            <w:gridSpan w:val="2" />
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="6" w:space="0" w:color="auto" />
+              <w:left w:val="single" w:sz="6" w:space="0" w:color="auto" />
+              <w:bottom w:val="single" w:sz="6" w:space="0" w:color="auto" />
+              <w:right w:val="single" w:sz="8" w:space="0" w:color="auto" />
+            </w:tcBorders>
+            <w:vAlign w:val="center" />
+          </w:tcPr>
+          <w:p w14:paraId="029AB4D5" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:pStyle w:val="a3" />
+              <w:spacing w:line="320" w:lineRule="exact" />
+              <w:ind w:leftChars="-20" w:left="-42" w:rightChars="-20" w:right="-42" w:firstLineChars="0" w:firstLine="0" />
+              <w:jc w:val="center" />
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+              </w:rPr>
+              <w:t>工</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+              </w:rPr>
+              <w:t>作</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+              </w:rPr>
+              <w:t>内</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+              </w:rPr>
+              <w:t>容</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="0022649E" w14:paraId="01FEDE89" w14:textId="77777777">
+        <w:trPr>
+          <w:cantSplit />
+          <w:trHeight w:val="9523" />
+          <w:jc w:val="center" />
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1754" w:type="dxa" />
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="6" w:space="0" w:color="auto" />
+              <w:left w:val="single" w:sz="8" w:space="0" w:color="auto" />
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto" />
+              <w:right w:val="single" w:sz="6" w:space="0" w:color="auto" />
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="6830CE3E" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:pStyle w:val="a3" />
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:ind w:leftChars="-20" w:left="-42" w:rightChars="-20" w:right="-42" w:firstLineChars="0" w:firstLine="0" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:sz w:val="21" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:sz w:val="21" />
+              </w:rPr>
+              <w:t>2026.10.08-2026.10.31</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="33D1FAE6" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>2026.11.01-2026.12.29</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="10355B17" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>2027.01.01-2027.02.19</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="0ABC6D2A" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>2027.02.20-2027.03.30</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="3F5E1EAD" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>2027.04.01-2027.04.13</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="3EBEEFED" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>2027.04.14-2027.04.27</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="1680651E" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>2027.04.30-2027.05.15</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="3F60213B" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>2027.05.16-2027.05.20</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="1C42346C" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>2027.05.21-2027.06.18</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="7737" w:type="dxa" />
+            <w:gridSpan w:val="2" />
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="6" w:space="0" w:color="auto" />
+              <w:left w:val="single" w:sz="6" w:space="0" w:color="auto" />
+              <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto" />
+              <w:right w:val="single" w:sz="8" w:space="0" w:color="auto" />
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="63910FD0" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:pStyle w:val="a3" />
+              <w:spacing w:beforeLines="50" w:before="156" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:ind w:leftChars="-20" w:left="-42" w:rightChars="-20" w:right="-42" w:firstLineChars="0" w:firstLine="0" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:sz w:val="21" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:sz w:val="21" />
+              </w:rPr>
+              <w:t>选择毕业论文指导老师，初步了解毕业论文的工作内容与各项要求。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="324F8A7F" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+            <w:pPr>
+              <w:pStyle w:val="a3" />
+              <w:spacing w:beforeLines="50" w:before="156" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:ind w:leftChars="-20" w:left="-42" w:rightChars="-20" w:right="-42" w:firstLineChars="0" w:firstLine="0" />
+              <w:jc w:val="left" />
+              <w:rPr>
+                <w:sz w:val="21" />
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="40DB44D1" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>查阅资料，选定课题方向与研究方法，填写开题报告。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="25CC430A" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="77F985E3" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>查阅有关的资料，开始收集论文相关的资料并记录、开始撰写论文。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="087443DA" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="3107C24E" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>完成初稿、在导师指导下进行修改完善、完成第一次查重并提交中期检查报告。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="0F5FF9E1" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="72338E3F" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>继续修改完善论文、完成第二次查重。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="60217022" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="5DE7EC7C" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>继续修改完善论文、完成第三次查重，论文定稿，提交指导教师记录。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="49B46749" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="0506A5F6" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>按要求提交材料，参加盲评。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="1BD92079" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="2F4D9EEE" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>按盲评意见进行修改完善并最终定稿，准备毕业答辩。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="073C843F" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="68EB70F3" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:before="40" w:after="40" w:line="276" w:lineRule="auto" />
+              <w:jc w:val="left" />
+            </w:pPr>
+            <w:r>
+              <w:t>参加毕业答辩、资料整理、打印和提交终稿。</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="0022649E" w14:paraId="69B815B3" w14:textId="77777777">
+        <w:trPr>
+          <w:cantSplit />
+          <w:trHeight w:val="1360" />
+          <w:jc w:val="center" />
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4745" w:type="dxa" />
+            <w:gridSpan w:val="2" />
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="auto" />
+              <w:left w:val="single" w:sz="8" w:space="0" w:color="auto" />
+              <w:bottom w:val="single" w:sz="8" w:space="0" w:color="auto" />
+              <w:right w:val="single" w:sz="8" w:space="0" w:color="auto" />
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="29ABEE6F" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="440" w:lineRule="exact" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>选题是否合适：</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□是</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve">    </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□否</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="43E6E8CD" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="440" w:lineRule="exact" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>方案是否可行：</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□是</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve">    </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□否</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="0C7DCE1A" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="440" w:lineRule="exact" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>进程是否合理：</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□是</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve">    </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□否</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="515875D0" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="440" w:lineRule="exact" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>任务能否完成：</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□能</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve">    </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□不能</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="49AC9982" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+            <w:pPr>
+              <w:spacing w:line="440" w:lineRule="exact" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="7D89EE1C" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="440" w:lineRule="exact" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>指导教师</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="2F8098DE" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="440" w:lineRule="exact" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>（签字）</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve">            2026</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>年</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>12</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>月</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>28</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>日</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4746" w:type="dxa" />
+            <w:tcBorders>
+              <w:top w:val="single" w:sz="4" w:space="0" w:color="auto" />
+              <w:left w:val="single" w:sz="8" w:space="0" w:color="auto" />
+              <w:bottom w:val="single" w:sz="8" w:space="0" w:color="auto" />
+              <w:right w:val="single" w:sz="8" w:space="0" w:color="auto" />
+            </w:tcBorders>
+          </w:tcPr>
+          <w:p w14:paraId="73753751" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="440" w:lineRule="exact" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>选题是否合适：</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□是</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve">    </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□否</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="72D800E1" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="440" w:lineRule="exact" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>方案是否可行：</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□是</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve">    </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□否</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="63A6ABA7" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="440" w:lineRule="exact" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>进程是否合理：</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□是</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve">    </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□否</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="0C13FF83" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="440" w:lineRule="exact" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>任务能否完成：</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□能</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve">    </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>□不能</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="763DEFE5" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+            <w:pPr>
+              <w:spacing w:line="440" w:lineRule="exact" />
+              <w:ind w:firstLineChars="360" w:firstLine="864" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="412923F2" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="440" w:lineRule="exact" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>指导小组组长</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="6254C936" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="00000000">
+            <w:pPr>
+              <w:spacing w:line="440" w:lineRule="exact" />
+              <w:rPr>
+                <w:sz w:val="24" />
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>（签字）</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t xml:space="preserve">             2026</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>年</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>12</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>月</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>28</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia" />
+                <w:sz w:val="24" />
+              </w:rPr>
+              <w:t>日</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w14:paraId="5625623F" w14:textId="77777777" w:rsidR="0022649E" w:rsidRDefault="0022649E">
+      <w:pPr>
+        <w:spacing w:line="40" w:lineRule="exact" />
+      </w:pPr>
+    </w:p>
+    <w:sectPr w:rsidR="0022649E">
+      <w:footerReference w:type="even" r:id="rId7" />
+      <w:footerReference w:type="default" r:id="rId8" />
+      <w:pgSz w:w="11906" w:h="16838" />
+      <w:pgMar w:top="1418" w:right="1247" w:bottom="1304" w:left="1247" w:header="851" w:footer="907" w:gutter="0" />
+      <w:cols w:space="720" />
+      <w:docGrid w:type="linesAndChars" w:linePitch="312" />
+    </w:sectPr>
+  </w:body>
+</w:document>

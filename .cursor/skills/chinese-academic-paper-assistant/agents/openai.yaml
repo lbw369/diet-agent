@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "中文论文文献综述助手"
+  short_description: "上传 8 篇以上文献或查找候选文献，一键生成完整文献综述和覆盖简表。"
+  default_prompt: "请使用 chinese-academic-paper-assistant，根据我上传的文献一键生成完整文献综述，并附文献覆盖简表；如果我没有文献，请先查找公开候选文献并生成待核验版综述。"
