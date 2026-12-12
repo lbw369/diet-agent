@@ -1,0 +1,219 @@
+:root {
+  --diet-bg-top: #f3faf6;
+  --diet-bg-bottom: #f8fbf9;
+  --diet-surface: rgba(255, 255, 255, 0.92);
+  --diet-primary: #159969;
+  --diet-primary-dark: #0f7651;
+  --diet-primary-soft: #e6f7ef;
+  --diet-border: #e2efe8;
+  --diet-text: #163026;
+  --diet-muted: #5d746a;
+  --diet-shadow-sm: 0 4px 16px rgba(21, 94, 67, 0.06);
+  --diet-shadow-md: 0 12px 32px rgba(21, 94, 67, 0.09);
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--diet-text);
+  background:
+    radial-gradient(circle at 0% 0%, rgba(16, 185, 129, 0.14), transparent 36rem),
+    radial-gradient(circle at 100% 10%, rgba(56, 189, 148, 0.10), transparent 30rem),
+    linear-gradient(180deg, var(--diet-bg-top) 0%, var(--diet-bg-bottom) 100%);
+  background-attachment: fixed;
+  font-family: 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Shell container */
+.diet-layout {
+  min-height: 100vh;
+  background: transparent !important;
+}
+
+.diet-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  height: 68px !important;
+  line-height: normal !important;
+  padding: 0 24px !important;
+  background: rgba(255, 255, 255, 0.84) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(21, 153, 105, 0.12);
+  box-shadow: 0 4px 20px rgba(21, 94, 67, 0.05);
+}
+
+.diet-header-inner {
+  max-width: 1340px;
+  height: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.diet-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  flex-shrink: 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.diet-brand-badge {
+  width: 40px;
+  height: 40px;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #159969 0%, #34c794 100%);
+  box-shadow: 0 6px 16px rgba(21, 153, 105, 0.28);
+}
+
+.diet-brand-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--diet-text);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.diet-brand-sub {
+  font-size: 11.5px;
+  color: var(--diet-muted);
+  margin-top: 2px;
+}
+
+.diet-nav-menu {
+  flex: 1;
+  min-width: 0;
+  justify-content: center;
+  background: transparent !important;
+  border-bottom: none !important;
+  line-height: 64px !important;
+}
+
+.diet-nav-menu .ant-menu-item {
+  border-radius: 10px !important;
+  margin-inline: 3px !important;
+  font-weight: 500;
+}
+
+.diet-content {
+  width: 100%;
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 24px 24px 48px;
+}
+
+/* Glass cards & elevated surfaces */
+.diet-card {
+  border-radius: 18px !important;
+  border: 1px solid var(--diet-border) !important;
+  box-shadow: var(--diet-shadow-sm) !important;
+  background: var(--diet-surface) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.diet-card-hoverable:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--diet-shadow-md) !important;
+  border-color: rgba(21, 153, 105, 0.32) !important;
+}
+
+/* Page header block */
+.page-hero-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.page-hero-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--diet-text);
+  letter-spacing: -0.02em;
+}
+
+.page-hero-desc {
+  margin: 4px 0 0;
+  color: var(--diet-muted);
+  font-size: 13.5px;
+}
+
+/* JSON Code Viewer */
+.json-viewer {
+  margin: 0;
+  max-height: 460px;
+  overflow: auto;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #d9ebe2;
+  background: #f5fbf8;
+  color: #1e3b30;
+  font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(21, 153, 105, 0.22);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(21, 153, 105, 0.38);
+}
+
+/* Responsive helpers */
+.mobile-menu-btn {
+  display: none !important;
+}
+
+@media (max-width: 992px) {
+  .desktop-nav-wrap {
+    display: none !important;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex !important;
+  }
+
+  .diet-header {
+    padding: 0 14px !important;
+  }
+
+  .diet-content {
+    padding: 16px 14px 36px;
+  }
+}
